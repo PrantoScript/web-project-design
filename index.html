@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pranto Tech Learning Academy</title>
+
+<style>
+*{box-sizing:border-box;}
+
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-image:url(bg.jpg3.png);
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+  min-height:100vh;
+  color:#1f2a36;
+}
+
+.header{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:#2c3e50;
+  color:white;
+  padding:15px;
+  z-index:999;
+}
+.header h1{margin:0;}
+.header p{margin:5px 0 0 0;font-size:13px;}
+
+.container{
+  position:relative;
+  max-width:1000px;
+  margin:110px auto 150px;
+  padding:20px;
+}
+
+.card{
+  background:rgba(255,255,255,0.80);
+  border-radius:14px;
+  padding:18px;
+  margin-bottom:18px;
+}
+
+.course-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:14px;
+}
+.course{
+  position:relative;
+  background:rgba(255,255,255,0.75);
+  padding:14px;
+  border-radius:14px;
+}
+.discount{
+  position:absolute;
+  top:10px;
+  right:10px;
+  background:red;
+  color:white;
+  padding:5px 10px;
+  border-radius:20px;
+  font-size:12px;
+}
+
+.payment{
+  position:relative;
+}
+.pay-badge{
+  position:absolute;
+  top:10px;
+  right:10px;
+  padding:6px 10px;
+  border-radius:20px;
+  background:rgba(255,255,255,0.3);
+  backdrop-filter:blur(10px);
+  font-size:12px;
+}
+.method{
+  background:rgba(255,255,255,0.7);
+  padding:14px;
+  border-radius:14px;
+  margin-top:12px;
+}
+
+label{font-size:12px;font-weight:bold;}
+input,select,textarea{
+  width:100%;
+  padding:10px;
+  margin-top:5px;
+  border-radius:10px;
+  border:1px solid #ccc;
+}
+
+.glass-btn{
+  padding:10px 16px;
+  border-radius:14px;
+  background:rgba(255,255,255,0.25);
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,0.4);
+  cursor:pointer;
+  font-weight:bold;
+  margin-top:10px;
+}
+
+.footer{
+  position:absolute;
+  width:100%;
+  background:#2c3e50;
+  color:white;
+  text-align:center;
+  padding:12px;
+  margin-top:20px;
+}
+
+@media(max-width:768px){
+  .course-grid{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <h1>Pranto Tech Learning Academy</h1>
+  <p>Online Courses • Payment • Teacher Chat</p>
+</div>
+
+<div class="container">
+
+<div class="card">
+<h2>Available Courses</h2>
+<div class="course-grid">
+  <div class="course"><div class="discount">50% Discount</div><b>Web Design (HTML & CSS)</b></div>
+  <div class="course"><div class="discount">30% Discount</div><b>Java Programming</b></div>
+  <div class="course"><div class="discount">20% Discount</div><b>C Programming</b></div>
+  <div class="course"><div class="discount">40% Discount</div><b>Data Structures</b></div>
+</div>
+</div>
+
+<div class="card payment">
+<span class="pay-badge">Payment</span>
+<h2>bKash / Nagad Payment</h2>
+<p><b>Academy Number:</b> 01311895881</p>
+
+<div class="method">
+<b>bKash Payment</b><br>
+Send Money to: <b>01311895881</b>
+<label>Your bKash Number</label>
+<input type="text">
+<label>Transaction ID</label>
+<input type="text">
+</div>
+
+<div class="method">
+<b>Nagad Payment</b><br>
+Send Money to: <b>01311895581</b>
+<label>Your Nagad Number</label>
+<input type="text">
+<label>Transaction ID</label>
+<input type="text">
+</div>
+
+<button class="glass-btn">Confirm Payment</button>
+</div>
+
+<div class="card">
+<h2>Chat Inbox</h2>
+<p>Teacher der mail & course related question korar jonno.</p>
+<label>Name</label>
+<input type="text">
+<label>Email</label>
+<input type="email">
+<label>Send To</label>
+<select>
+<option>Teacher</option>
+<option>Course Support</option>
+</select>
+<label>Message</label>
+<textarea></textarea>
+<button class="glass-btn">Send Message</button>
+</div>
+
+<div class="footer">
+© 2026 Pranto Smart Learning Academy
+</div>
+
+</div>
+</body>
+</html>
